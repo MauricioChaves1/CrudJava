@@ -1,0 +1,5 @@
+{"properties": [{
+  "name": "cnpj.api.base-url",
+  "type": "java.lang.String",
+  "description": "Api utilizada para realizar busca de cnpj"
+}]}
